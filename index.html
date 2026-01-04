@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="MITCHAKA Web Builders builds and maintains simple, high-converting websites for local businesses on a monthly plan. Hosting, domain setup, and updates included." />
+  <title>MITCHAKA Web Builders</title>
+
+  <style>
+    :root{
+      --bg:#070A12;
+      --card:#0D1222;
+      --text:#EAF0FF;
+      --muted:rgba(234,240,255,.72);
+      --line:rgba(234,240,255,.12);
+      --brand1:#7C3AED;
+      --brand2:#22D3EE;
+      --ok:#34D399;
+      --shadow: 0 20px 70px rgba(0,0,0,.45);
+      --radius: 18px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial;
+      color:var(--text);
+      background:
+        radial-gradient(900px 500px at 15% 10%, rgba(124,58,237,.35), transparent 55%),
+        radial-gradient(900px 500px at 85% 20%, rgba(34,211,238,.22), transparent 55%),
+        var(--bg);
+    }
+    a{color:inherit}
+    .wrap{max-width:1100px;margin:0 auto;padding:22px}
+
+    .nav{
+      position:sticky;top:0;z-index:10;
+      backdrop-filter: blur(10px);
+      background: rgba(7,10,18,.75);
+      border-bottom:1px solid var(--line);
+    }
+    .nav .inner{
+      display:flex;align-items:center;justify-content:space-between;
+    }
+    .brand{
+      display:flex;align-items:center;gap:10px;font-weight:800;
+    }
+    .logo{
+      width:36px;height:36px;border-radius:12px;
+      background: linear-gradient(135deg, var(--brand1), var(--brand2));
+    }
+    .btn{
+      padding:12px 16px;border-radius:14px;
+      font-weight:700;font-size:14px;
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.05);
+      text-decoration:none;
+    }
+    .btn.primary{
+      border:none;
+      background: linear-gradient(135deg, var(--brand1), var(--brand2));
+      color:#071018;
+    }
+
+    h1{
+      font-size: clamp(34px, 4vw, 52px);
+      line-height:1.05;
+      margin:16px 0 10px;
+    }
+    .lead{color:var(--muted);max-width:60ch;line-height:1.6}
+
+    section{padding:36px 0}
+    .grid{display:grid;gap:16px}
+    .grid.three{grid-template-columns:repeat(3,1fr)}
+    .grid.two{grid-template-columns:repeat(2,1fr)}
+
+    .card{
+      border:1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      border-radius: var(--radius);
+      padding:18px;
+      box-shadow: var(--shadow);
+    }
+    .price{
+      font-size:34px;font-weight:900;
+    }
+    ul{list-style:none;padding:0;margin:12px 0}
+    li{margin:8px 0;color:var(--muted)}
+    footer{padding:30px 0;color:rgba(234,240,255,.55);font-size:13px}
+
+    @media(max-width:900px){
+      .grid.three,.grid.two{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="nav">
+    <div class="wrap inner">
+      <div class="brand">
+        <div class="logo"></div>
+        <div>
+          <div style="font-size:13px;opacity:.8">MITCHAKA</div>
+          <div style="font-size:15px">Web Builders</div>
+        </div>
+      </div>
+      <a class="btn primary" href="#contact">Get Started</a>
+    </div>
+  </div>
+
+  <main class="wrap">
+
+    <!-- HERO -->
+    <section>
+      <h1>Simple websites that make local businesses look legit.</h1>
+      <p class="lead">
+        MITCHAKA Web Builders designs, hosts, and maintains clean one-page websites for local service businesses.
+        You pay monthly. I handle everything technical.
+      </p>
+      <div style="margin-top:16px">
+        <a class="btn primary" href="#pricing">See Pricing</a>
+        <a class="btn" href="#contact">Contact</a>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section>
+      <div class="grid three">
+        <div class="card">
+          <h3>Website Design</h3>
+          <p class="lead">Modern one-page sites focused on calls, trust, and clarity.</p>
+        </div>
+        <div class="card">
+          <h3>Hosting & Security</h3>
+          <p class="lead">Fast hosting, SSL, and uptime included.</p>
+        </div>
+        <div class="card">
+          <h3>Maintenance</h3>
+          <p class="lead">Edits, updates, and fixes handled for you.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing">
+      <div class="grid two">
+        <div class="card">
+          <h3>Monthly Website Plan</h3>
+          <div class="price">Starting at $50<span style="font-size:14px;font-weight:700">/month</span></div>
+          <ul>
+            <li>✔ One-page website</li>
+            <li>✔ Hosting + SSL</li>
+            <li>✔ Domain setup & management</li>
+            <li>✔ Ongoing updates</li>
+            <li>✔ Cancel anytime</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Who this is for</h3>
+          <p class="lead">
+            Plumbers, barbers, cleaners, contractors, salons, and other local businesses
+            that want to look professional online without dealing with tech.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- POLICIES -->
+    <section>
+      <div class="grid two">
+        <div class="card">
+          <h3>Cancellation</h3>
+          <p class="lead">
+            Subscriptions are billed monthly and can be cancelled anytime.
+            Websites remain live until the end of the billing period.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Refunds</h3>
+          <p class="lead">
+            Due to time and setup involved, monthly payments are non-refundable.
+            Billing mistakes are corrected immediately.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="card">
+        <h3>Get a website preview</h3>
+        <p class="lead">
+          Email your business name, phone number, services, or Google Maps link.
+          I’ll send you a preview website.
+        </p>
+        <p style="font-weight:800;margin-top:12px">
+          📧 Mitchelakaelu@gmail.com
+        </p>
+        <a class="btn primary"
+           href="mailto:Mitchelakaelu@gmail.com?subject=Website%20Preview%20Request&body=Business%20Name:%0APhone:%0AServices:%0ACity:%0AGoogle%20Maps%20Link:%0A">
+          Email for Preview
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="y"></span> MITCHAKA Web Builders · Monthly website services for local businesses
+    </footer>
+
+  </main>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
